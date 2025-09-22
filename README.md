@@ -1,4 +1,4 @@
-# Examen FrontEnd (Vue 3 + Vite + Router)
+# Examen FrontEnd
 
 Proyecto con Vue Router y Bootstrap.
 
